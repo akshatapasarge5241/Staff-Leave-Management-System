@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{% static 'css/edit_staff.css' %}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Edit Form</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Username</label>
+        <input type="text" name="username" value="{{ user.username }}" required><br>
+        <label>New Password</label>
+        <input type="password" name="password" placeholder="enter a password"><br>
+        <button type="submit">Update Staff</button>
+    </form> 
+    <a href="{% url 'manage_staff' %}">Back to mange staff</a>
+</body>
+</html>

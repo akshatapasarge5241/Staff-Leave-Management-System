@@ -1,0 +1,73 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)),
+        url("https://images.unsplash.com/photo-1497366216548-37526070297c");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.login-box{
+    width:350px;
+    background:rgba(255,255,255,0.95);
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    margin-top:10px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#6c757d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5a6268;
+}
+
+.register{
+    text-align:center;
+    margin-top:15px;
+}
+
+.register a{
+    text-decoration:none;
+    color:#007bff;
+}

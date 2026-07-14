@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+</head>
+<body>
+    <center>
+        <h1>SLMS</h1>
+        <p>staff leave management system</p>
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'register' %}">Register</a>
+        <br><br><br>
+    </center>
+<!-- Footer -->
+<footer>
+    @ copyright 2026 Dhee Coding Lab (DCL) | All Right Reserved
+</footer>
+</body>
+</html>
